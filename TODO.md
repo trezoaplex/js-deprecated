@@ -17,7 +17,7 @@
       - [x] SignMetadata
       - [x] CreateMasterEdition
       - [x] MintNewEditionFromMasterEditionViaToken
-      - [ ] [MintNewEditionFromMasterEditionViaVaultProxy](https://github.com/metaplex-foundation/js/issues/116)
+      - [ ] [MintNewEditionFromMasterEditionViaVaultProxy](https://github.com/trezoaplex-foundation/js/issues/116)
     - [x] Actions
       - [X] Create
       - [X] Update
@@ -103,15 +103,15 @@
       - [ ] SetVaultAndAuctionAuthorities
       - [ ] UnwindVault
   - [ ] Candy Machine
-    - [ ] [Accounts](https://github.com/metaplex-foundation/metaplex-program-library/issues/28)
+    - [ ] [Accounts](https://github.com/trezoaplex-foundation/metaplex-program-library/issues/28)
       - [ ] Candy Machine
-    - [ ] [Instructions](https://github.com/metaplex-foundation/metaplex-program-library/issues/28)
+    - [ ] [Instructions](https://github.com/trezoaplex-foundation/metaplex-program-library/issues/28)
       - [ ] Mint
       - [ ] Update
       - [ ] Initialize
       - [ ] Initialize Config
       - [ ] Add Config Lines
-    - [ ] [Actions](https://github.com/metaplex-foundation/js/issues/110)
+    - [ ] [Actions](https://github.com/trezoaplex-foundation/js/issues/110)
   - [ ] Fair Launch
     - [ ] Accounts
       - [ ] Fair Launch

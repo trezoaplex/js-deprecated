@@ -9,7 +9,7 @@ import StreamZip from 'node-stream-zip';
 
 const rustGithubRepository = 'metaplex-program-library';
 const repositoryDir = `${rustGithubRepository}-master`;
-const rustProgramsRepository = `https://github.com/metaplex-foundation/${rustGithubRepository}/archive/refs/heads/master.zip`;
+const rustProgramsRepository = `https://github.com/trezoaplex-foundation/${rustGithubRepository}/archive/refs/heads/master.zip`;
 
 const isLocal = process.env.LOCAL_TPL === '1';
 

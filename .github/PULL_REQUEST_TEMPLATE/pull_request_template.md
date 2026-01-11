@@ -15,7 +15,7 @@ Thanks again!
 
 <!--
 - If there's an existing issue for your change, please link to it.
-- If there's _not_ an existing issue, please open one first to make it more likely that this update will be accepted: https://github.com/metaplex-foundation/js/issues/new/choose. -->
+- If there's _not_ an existing issue, please open one first to make it more likely that this update will be accepted: https://github.com/trezoaplex-foundation/js/issues/new/choose. -->
 
 ### What's being changed?
 

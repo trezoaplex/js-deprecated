@@ -4,7 +4,7 @@
 
 Please note that this library has been archived and is no longer being maintained. To integrate Trezoaplex's program with your JavaScript applications **please use the new JS SDK**:
 
-- 🐙 [New JS SDK repository](https://github.com/metaplex-foundation/js)
+- 🐙 [New JS SDK repository](https://github.com/trezoaplex-foundation/js)
 - 📦 [New JS SDK NPM package](https://www.npmjs.com/package/@trezoaplex-foundation/js)
 
 ---
@@ -19,16 +19,16 @@ surprise users when Experimental API modifications occur.
 
 ## Documentation
 
-- [API Docs](https://metaplex-foundation.github.io/js)
+- [API Docs](https://trezoaplex-foundation.github.io/js)
 - [Guides](https://docs.trezoaplex.com/sdk/js/getting-started)
 
 ## Community
 
-Join our [Discussions](https://github.com/metaplex-foundation/js/discussions)
+Join our [Discussions](https://github.com/trezoaplex-foundation/js/discussions)
 
 ## Contributing
 Visit [Contributing](CONTRIBUTING.md)
 
 ## Good First Issues
 
-See the list of starter issues [here](https://github.com/metaplex-foundation/js/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+See the list of starter issues [here](https://github.com/trezoaplex-foundation/js/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
