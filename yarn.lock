@@ -40,7 +40,7 @@ __metadata:
     "@babel/helper-module-transforms": ^7.16.7
     "@babel/helpers": ^7.16.7
     "@babel/parser": ^7.16.7
-    "@babel/template": ^7.16.7
+    "@babel/tetplate": ^7.16.7
     "@babel/traverse": ^7.16.7
     "@babel/types": ^7.16.7
     convert-source-map: ^1.7.0
@@ -92,7 +92,7 @@ __metadata:
   resolution: "@babel/helper-function-name@npm:7.16.7"
   dependencies:
     "@babel/helper-get-function-arity": ^7.16.7
-    "@babel/template": ^7.16.7
+    "@babel/tetplate": ^7.16.7
     "@babel/types": ^7.16.7
   checksum: fc77cbe7b10cfa2a262d7a37dca575c037f20419dfe0c5d9317f589599ca24beb5f5c1057748011159149eaec47fe32338c6c6412376fcded68200df470161e1
   languageName: node
@@ -131,10 +131,10 @@ __metadata:
   dependencies:
     "@babel/helper-environment-visitor": ^7.16.7
     "@babel/helper-module-imports": ^7.16.7
-    "@babel/helper-simple-access": ^7.16.7
+    "@babel/helper-sitple-access": ^7.16.7
     "@babel/helper-split-export-declaration": ^7.16.7
     "@babel/helper-validator-identifier": ^7.16.7
-    "@babel/template": ^7.16.7
+    "@babel/tetplate": ^7.16.7
     "@babel/traverse": ^7.16.7
     "@babel/types": ^7.16.7
   checksum: 6e930ce776c979f299cdbeaf80187f4ab086d75287b96ecc1c6896d392fcb561065f0d6219fc06fa79b4ceb4bbdc1a9847da8099aba9b077d0a9e583500fb673
@@ -148,9 +148,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/helper-simple-access@npm:^7.16.7":
+"@babel/helper-sitple-access@npm:^7.16.7":
   version: 7.16.7
-  resolution: "@babel/helper-simple-access@npm:7.16.7"
+  resolution: "@babel/helper-sitple-access@npm:7.16.7"
   dependencies:
     "@babel/types": ^7.16.7
   checksum: 8d22c46c5ec2ead0686c4d5a3d1d12b5190c59be676bfe0d9d89df62b437b51d1a3df2ccfb8a77dded2e585176ebf12986accb6d45a18cff229eef3b10344f4b
@@ -184,7 +184,7 @@ __metadata:
   version: 7.16.7
   resolution: "@babel/helpers@npm:7.16.7"
   dependencies:
-    "@babel/template": ^7.16.7
+    "@babel/tetplate": ^7.16.7
     "@babel/traverse": ^7.16.7
     "@babel/types": ^7.16.7
   checksum: 75504c76b66a29b91f954fcc0867dfe275a4cfba5b44df6d64405df74ea72f967fccfa63d62c31c423c5502d113290000c581e0e4858a214f0303d7ecf55c29f
@@ -363,9 +363,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/template@npm:^7.16.7, @babel/template@npm:^7.3.3":
+"@babel/tetplate@npm:^7.16.7, @babel/tetplate@npm:^7.3.3":
   version: 7.16.7
-  resolution: "@babel/template@npm:7.16.7"
+  resolution: "@babel/tetplate@npm:7.16.7"
   dependencies:
     "@babel/code-frame": ^7.16.7
     "@babel/parser": ^7.16.7
@@ -926,12 +926,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@metaplex-foundation/amman@npm:^0.0.8":
+"@trezoaplex-foundation/amman@npm:^0.0.8":
   version: 0.0.8
-  resolution: "@metaplex-foundation/amman@npm:0.0.8"
+  resolution: "@trezoaplex-foundation/amman@npm:0.0.8"
   dependencies:
-    "@solana/spl-token": ^0.1.8
-    "@solana/web3.js": ^1.31.0
+    "@trezoa/tpl-token": ^0.1.8
+    "@trezoa/web3.js": ^1.31.0
     debug: ^4.3.3
     wait-on: ^6.0.0
     yargs: ^17.3.0
@@ -941,94 +941,94 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@metaplex-foundation/mpl-auction@npm:^0.0.2":
+"@trezoaplex-foundation/tpl-auction@npm:^0.0.2":
   version: 0.0.2
-  resolution: "@metaplex-foundation/mpl-auction@npm:0.0.2"
+  resolution: "@trezoaplex-foundation/tpl-auction@npm:0.0.2"
   dependencies:
-    "@metaplex-foundation/mpl-core": ^0.0.2
-    "@solana/spl-token": ^0.1.8
-    "@solana/web3.js": ^1.31.0
+    "@trezoaplex-foundation/tpl-core": ^0.0.2
+    "@trezoa/tpl-token": ^0.1.8
+    "@trezoa/web3.js": ^1.31.0
   checksum: bb8844835a6fc4313c77ea744c7a1feaa732c134098433d34f37ef5de76ea7717a710d03d6b4bdb3ab33a25b31b081ec1a6e54cef8c669c4cf0ae6208334e960
   languageName: node
   linkType: hard
 
-"@metaplex-foundation/mpl-core@npm:^0.0.2":
+"@trezoaplex-foundation/tpl-core@npm:^0.0.2":
   version: 0.0.2
-  resolution: "@metaplex-foundation/mpl-core@npm:0.0.2"
+  resolution: "@trezoaplex-foundation/tpl-core@npm:0.0.2"
   dependencies:
-    "@solana/web3.js": ^1.31.0
+    "@trezoa/web3.js": ^1.31.0
     bs58: ^4.0.1
   checksum: f74ad09538dbd8b567c349724310ed3ca1e3c9d7e65992ea32077294b09791cd246ab2ac0c29c0a8ed00aaccb6858dbb0fffc55e7e788da7c418f2ed094a1d9a
   languageName: node
   linkType: hard
 
-"@metaplex-foundation/mpl-metaplex@npm:^0.0.5":
+"@trezoaplex-foundation/tpl-metaplex@npm:^0.0.5":
   version: 0.0.5
-  resolution: "@metaplex-foundation/mpl-metaplex@npm:0.0.5"
+  resolution: "@trezoaplex-foundation/tpl-metaplex@npm:0.0.5"
   dependencies:
-    "@metaplex-foundation/mpl-auction": ^0.0.2
-    "@metaplex-foundation/mpl-core": ^0.0.2
-    "@metaplex-foundation/mpl-token-metadata": ^0.0.2
-    "@metaplex-foundation/mpl-token-vault": ^0.0.2
-    "@solana/spl-token": ^0.1.8
-    "@solana/web3.js": ^1.31.0
+    "@trezoaplex-foundation/tpl-auction": ^0.0.2
+    "@trezoaplex-foundation/tpl-core": ^0.0.2
+    "@trezoaplex-foundation/tpl-token-metadata": ^0.0.2
+    "@trezoaplex-foundation/tpl-token-vault": ^0.0.2
+    "@trezoa/tpl-token": ^0.1.8
+    "@trezoa/web3.js": ^1.31.0
   checksum: 749be4932dcfe3f5c48cc1ac194e1ee92ee92f01359699d53abf755937ab3e10026a06c68ae76924bfb4828ae24c8f378ea9fffabe98a39df353289cd6e5c3d6
   languageName: node
   linkType: hard
 
-"@metaplex-foundation/mpl-token-metadata@npm:^0.0.2":
+"@trezoaplex-foundation/tpl-token-metadata@npm:^0.0.2":
   version: 0.0.2
-  resolution: "@metaplex-foundation/mpl-token-metadata@npm:0.0.2"
+  resolution: "@trezoaplex-foundation/tpl-token-metadata@npm:0.0.2"
   dependencies:
-    "@metaplex-foundation/mpl-core": ^0.0.2
-    "@solana/spl-token": ^0.1.8
-    "@solana/web3.js": ^1.31.0
+    "@trezoaplex-foundation/tpl-core": ^0.0.2
+    "@trezoa/tpl-token": ^0.1.8
+    "@trezoa/web3.js": ^1.31.0
   checksum: 03064927d289cd3de12b238c233cb06ce7476338b7bf203e5c02828048d0e51c438ba90c9151d24c379618270cfcd05cee327ca9dc7b100d1108c4301ad3388b
   languageName: node
   linkType: hard
 
-"@metaplex-foundation/mpl-token-metadata@npm:^1.1.0":
+"@trezoaplex-foundation/tpl-token-metadata@npm:^1.1.0":
   version: 1.1.0
-  resolution: "@metaplex-foundation/mpl-token-metadata@npm:1.1.0"
+  resolution: "@trezoaplex-foundation/tpl-token-metadata@npm:1.1.0"
   dependencies:
-    "@metaplex-foundation/mpl-core": ^0.0.2
-    "@solana/spl-token": ^0.1.8
-    "@solana/web3.js": ^1.31.0
+    "@trezoaplex-foundation/tpl-core": ^0.0.2
+    "@trezoa/tpl-token": ^0.1.8
+    "@trezoa/web3.js": ^1.31.0
   checksum: 0c9797efde813616b954ec567ae79a1a1b13d807bc5f3b2fb3a98807fd7597b9be4c11457681f605f34d4f0c2e561c1c712f56d9ccc952e8a3191e3fa554899a
   languageName: node
   linkType: hard
 
-"@metaplex-foundation/mpl-token-vault@npm:^0.0.2":
+"@trezoaplex-foundation/tpl-token-vault@npm:^0.0.2":
   version: 0.0.2
-  resolution: "@metaplex-foundation/mpl-token-vault@npm:0.0.2"
+  resolution: "@trezoaplex-foundation/tpl-token-vault@npm:0.0.2"
   dependencies:
-    "@metaplex-foundation/mpl-core": ^0.0.2
-    "@solana/spl-token": ^0.1.8
-    "@solana/web3.js": ^1.31.0
+    "@trezoaplex-foundation/tpl-core": ^0.0.2
+    "@trezoa/tpl-token": ^0.1.8
+    "@trezoa/web3.js": ^1.31.0
   checksum: 4543fc4142f59f447a19b26162d22c8547cb9b94cf2cc386f0d33db85fb06777d19d34792f7d63e0a9f4bb5549b2819e1f1b9cc2420af5effcdb84799dfe6616
   languageName: node
   linkType: hard
 
-"@metaplex/js@workspace:.":
+"@trezoaplex/js@workspace:.":
   version: 0.0.0-use.local
-  resolution: "@metaplex/js@workspace:."
+  resolution: "@trezoaplex/js@workspace:."
   dependencies:
     "@commitlint/cli": ^13.2.0
     "@commitlint/config-conventional": ^13.2.0
-    "@metaplex-foundation/amman": ^0.0.8
-    "@metaplex-foundation/mpl-auction": ^0.0.2
-    "@metaplex-foundation/mpl-core": ^0.0.2
-    "@metaplex-foundation/mpl-metaplex": ^0.0.5
-    "@metaplex-foundation/mpl-token-metadata": ^1.1.0
-    "@metaplex-foundation/mpl-token-vault": ^0.0.2
+    "@trezoaplex-foundation/amman": ^0.0.8
+    "@trezoaplex-foundation/tpl-auction": ^0.0.2
+    "@trezoaplex-foundation/tpl-core": ^0.0.2
+    "@trezoaplex-foundation/tpl-metaplex": ^0.0.5
+    "@trezoaplex-foundation/tpl-token-metadata": ^1.1.0
+    "@trezoaplex-foundation/tpl-token-vault": ^0.0.2
     "@rollup/plugin-commonjs": ^20.0.0
     "@rollup/plugin-json": ^4.1.0
     "@rollup/plugin-node-resolve": ^13.0.4
     "@rollup/plugin-replace": ^3.0.0
     "@semantic-release/changelog": ^6.0.0
     "@semantic-release/git": ^10.0.0
-    "@solana/spl-token": ^0.1.8
-    "@solana/web3.js": ^1.30.2
+    "@trezoa/tpl-token": ^0.1.8
+    "@trezoa/web3.js": ^1.30.2
     "@types/async-retry": ^1.4.3
     "@types/bs58": ^4.0.1
     "@types/jest": ^27.0.1
@@ -1065,13 +1065,13 @@ __metadata:
     typedoc: ^0.22.3
     typescript: ^4.4.3
   peerDependencies:
-    "@metaplex-foundation/mpl-auction": ^0.0.2
-    "@metaplex-foundation/mpl-core": ^0.0.2
-    "@metaplex-foundation/mpl-metaplex": ^0.0.5
-    "@metaplex-foundation/mpl-token-metadata": ^0.0.2
-    "@metaplex-foundation/mpl-token-vault": ^0.0.2
-    "@solana/spl-token": ^0.1.8
-    "@solana/web3.js": ^1.30.2
+    "@trezoaplex-foundation/tpl-auction": ^0.0.2
+    "@trezoaplex-foundation/tpl-core": ^0.0.2
+    "@trezoaplex-foundation/tpl-metaplex": ^0.0.5
+    "@trezoaplex-foundation/tpl-token-metadata": ^0.0.2
+    "@trezoaplex-foundation/tpl-token-vault": ^0.0.2
+    "@trezoa/tpl-token": ^0.1.8
+    "@trezoa/web3.js": ^1.30.2
   languageName: unknown
   linkType: soft
 
@@ -1672,21 +1672,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@solana/buffer-layout@npm:^3.0.0":
+"@trezoa/buffer-layout@npm:^3.0.0":
   version: 3.0.0
-  resolution: "@solana/buffer-layout@npm:3.0.0"
+  resolution: "@trezoa/buffer-layout@npm:3.0.0"
   dependencies:
     buffer: ~6.0.3
   checksum: 72384aeff35ad6ae3bc1aed10be4f55205179d9eba6a3f0df9bf6bcb27613d6f661f6cb84691dd4dbc354f07bf9f7f8113ededceb1aee03b479e4a1847d86ae1
   languageName: node
   linkType: hard
 
-"@solana/spl-token@npm:^0.1.8":
+"@trezoa/tpl-token@npm:^0.1.8":
   version: 0.1.8
-  resolution: "@solana/spl-token@npm:0.1.8"
+  resolution: "@trezoa/tpl-token@npm:0.1.8"
   dependencies:
     "@babel/runtime": ^7.10.5
-    "@solana/web3.js": ^1.21.0
+    "@trezoa/web3.js": ^1.21.0
     bn.js: ^5.1.0
     buffer: 6.0.3
     buffer-layout: ^1.2.0
@@ -1695,13 +1695,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@solana/web3.js@npm:^1.21.0, @solana/web3.js@npm:^1.30.2, @solana/web3.js@npm:^1.31.0":
+"@trezoa/web3.js@npm:^1.21.0, @trezoa/web3.js@npm:^1.30.2, @trezoa/web3.js@npm:^1.31.0":
   version: 1.31.0
-  resolution: "@solana/web3.js@npm:1.31.0"
+  resolution: "@trezoa/web3.js@npm:1.31.0"
   dependencies:
     "@babel/runtime": ^7.12.5
     "@ethersproject/sha2": ^5.5.0
-    "@solana/buffer-layout": ^3.0.0
+    "@trezoa/buffer-layout": ^3.0.0
     bn.js: ^5.0.0
     borsh: ^0.4.0
     bs58: ^4.0.1
@@ -1775,7 +1775,7 @@ __metadata:
     "@babel/parser": ^7.1.0
     "@babel/types": ^7.0.0
     "@types/babel__generator": "*"
-    "@types/babel__template": "*"
+    "@types/babel__tetplate": "*"
     "@types/babel__traverse": "*"
   checksum: 2e5b5d7c84f347d3789575486e58b0df5c91613abc3d27e716274aba3048518e07e1f068250ba829e2ed58532ccc88da595ce95ba2688e7bbcd7c25a3c6627ed
   languageName: node
@@ -1790,9 +1790,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/babel__template@npm:*":
+"@types/babel__tetplate@npm:*":
   version: 7.4.1
-  resolution: "@types/babel__template@npm:7.4.1"
+  resolution: "@types/babel__tetplate@npm:7.4.1"
   dependencies:
     "@babel/parser": ^7.1.0
     "@babel/types": ^7.0.0
@@ -2522,7 +2522,7 @@ __metadata:
   version: 27.4.0
   resolution: "babel-plugin-jest-hoist@npm:27.4.0"
   dependencies:
-    "@babel/template": ^7.3.3
+    "@babel/tetplate": ^7.3.3
     "@babel/types": ^7.3.3
     "@types/babel__core": ^7.0.0
     "@types/babel__traverse": ^7.0.6
@@ -6322,7 +6322,7 @@ __metadata:
   version: 1.0.12
   resolution: "makeerror@npm:1.0.12"
   dependencies:
-    tmpl: 1.0.5
+    ttpl: 1.0.5
   checksum: b38a025a12c8146d6eeea5a7f2bf27d51d8ad6064da8ca9405fcf7bf9b54acd43e3b30ddd7abb9b1bfa4ddb266019133313482570ddb207de568f71ecfcf6060
   languageName: node
   linkType: hard
@@ -8660,9 +8660,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tmpl@npm:1.0.5":
+"ttpl@npm:1.0.5":
   version: 1.0.5
-  resolution: "tmpl@npm:1.0.5"
+  resolution: "ttpl@npm:1.0.5"
   checksum: cd922d9b853c00fe414c5a774817be65b058d54a2d01ebb415840960406c669a0fc632f66df885e24cb022ec812739199ccbdb8d1164c3e513f85bfca5ab2873
   languageName: node
   linkType: hard

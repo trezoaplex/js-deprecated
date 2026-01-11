@@ -9,7 +9,7 @@ describe('Conversion', () => {
   let coingecko: Coingecko;
 
   beforeAll(() => {
-    // why not just do a static method? well, even though our current Coingecko implementation
+    // why not just do a static method? well, even though our current Coingecko itplementation
     // for ConversionRateProvider is fully public API. Someone else might want to create a
     // class that has API keys or secrets, and would need instantiation. We don't want to create
     // an inflexible interface/
@@ -42,7 +42,7 @@ describe('Conversion', () => {
           arweave: {
             usd: 53.44,
           },
-          solana: {
+          trezoa: {
             usd: 203.81,
           },
         },
@@ -53,12 +53,12 @@ describe('Conversion', () => {
       };
       mockedAxios.mockResolvedValue(mockedResponse);
 
-      const result = await coingecko.getRate([Currency.AR, Currency.SOL], Currency.USD);
+      const result = await coingecko.getRate([Currency.AR, Currency.TRZ], Currency.USD);
       expect(result[0].from).toEqual(Currency.AR);
       expect(result[0].to).toEqual(Currency.USD);
       expect(result[0].rate).toEqual(53.44);
 
-      expect(result[1].from).toEqual(Currency.SOL);
+      expect(result[1].from).toEqual(Currency.TRZ);
       expect(result[1].to).toEqual(Currency.USD);
       expect(result[1].rate).toEqual(203.81);
     });
@@ -95,7 +95,7 @@ describe('Conversion', () => {
             usd: 53.44,
             eur: 46.05,
           },
-          solana: {
+          trezoa: {
             usd: 203.81,
             eur: 175.69,
           },
@@ -108,7 +108,7 @@ describe('Conversion', () => {
       mockedAxios.mockResolvedValue(mockedResponse);
 
       const result = await coingecko.getRate(
-        [Currency.AR, Currency.SOL],
+        [Currency.AR, Currency.TRZ],
         [Currency.USD, Currency.EUR],
       );
 
@@ -120,18 +120,18 @@ describe('Conversion', () => {
       expect(result[1].to).toEqual(Currency.EUR);
       expect(result[1].rate).toEqual(46.05);
 
-      expect(result[2].from).toEqual(Currency.SOL);
+      expect(result[2].from).toEqual(Currency.TRZ);
       expect(result[2].to).toEqual(Currency.USD);
       expect(result[2].rate).toEqual(203.81);
 
-      expect(result[3].from).toEqual(Currency.SOL);
+      expect(result[3].from).toEqual(Currency.TRZ);
       expect(result[3].to).toEqual(Currency.EUR);
       expect(result[3].rate).toEqual(175.69);
     });
 
     test('translateCurrency test transformation', () => {
       expect(Coingecko.translateCurrency(Currency.AR)).toBe('arweave');
-      expect(Coingecko.translateCurrency(Currency.SOL)).toBe('solana');
+      expect(Coingecko.translateCurrency(Currency.TRZ)).toBe('trezoa');
       expect(Coingecko.translateCurrency(Currency.USD)).toBe('usd');
       expect(Coingecko.translateCurrency(Currency.EUR)).toBe('eur');
 

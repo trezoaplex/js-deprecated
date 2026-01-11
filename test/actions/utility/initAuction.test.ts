@@ -1,12 +1,12 @@
 import BN from 'bn.js';
-import { NATIVE_MINT } from '@solana/spl-token';
+import { NATIVE_MINT } from '@trezoa/tpl-token';
 import {
   Auction,
   PriceFloor,
   PriceFloorType,
   WinnerLimit,
   WinnerLimitType,
-} from '@metaplex-foundation/mpl-auction';
+} from '@trezoaplex-foundation/tpl-auction';
 
 import { sleep } from '../../utils';
 import { generateConnectionAndWallet } from '../shared';

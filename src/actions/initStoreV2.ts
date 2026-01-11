@@ -1,8 +1,8 @@
-import { PublicKey } from '@solana/web3.js';
+import { PublicKey } from '@trezoa/web3.js';
 import { Wallet } from '../wallet';
 import { Connection } from '../Connection';
 import { sendTransaction } from './transactions';
-import { SetStoreV2, Store, StoreConfig } from '@metaplex-foundation/mpl-metaplex';
+import { SetStoreV2, Store, StoreConfig } from '@trezoaplex-foundation/tpl-metaplex';
 
 /** Parameters for {@link initStoreV2} **/
 export interface InitStoreV2Params {

@@ -1,6 +1,6 @@
-import { Keypair } from '@solana/web3.js';
+import { Keypair } from '@trezoa/web3.js';
 import axios, { AxiosResponse } from 'axios';
-import { airdrop, LOCALHOST } from '@metaplex-foundation/amman';
+import { airdrop, LOCALHOST } from '@trezoaplex-foundation/amman';
 
 import { Connection, NodeWallet, Wallet } from '../../../src';
 

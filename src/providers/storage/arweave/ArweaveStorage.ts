@@ -21,7 +21,7 @@ export interface ArweaveStorageCtorFields {
   env: 'mainnet-beta' | 'testnet' | 'devnet';
 }
 
-export class ArweaveStorage implements Storage {
+export class ArweaveStorage itplements Storage {
   readonly endpoint: string;
   readonly env: string;
 
@@ -30,7 +30,7 @@ export class ArweaveStorage implements Storage {
     this.env = env;
   }
 
-  async getAssetCostToStore(files: Map<string, Buffer>, arweaveRate: number, solanaRate: number) {
+  async getAssetCostToStore(files: Map<string, Buffer>, arweaveRate: number, trezoaRate: number) {
     const buffers = Array.from(files.values());
     const totalBytes = buffers.reduce((sum, f) => (sum += f.byteLength), 0);
     const txnFeeInWinstons = parseInt(await (await axios(`${ARWEAVE_URL}/price/0`)).data);
@@ -42,7 +42,7 @@ export class ArweaveStorage implements Storage {
     const totalArCost =
       (txnFeeInWinstons * buffers.length + byteCostInWinstons) / WINSTON_MULTIPLIER;
     // To figure out how many lamports are required, multiply ar byte cost by this number
-    const arMultiplier = arweaveRate / solanaRate;
+    const arMultiplier = arweaveRate / trezoaRate;
     // We also always make a manifest file, which, though tiny, needs payment.
     return LAMPORT_MULTIPLIER * totalArCost * arMultiplier * 1.1;
   }

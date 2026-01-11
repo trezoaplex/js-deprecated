@@ -1,9 +1,9 @@
-import { PublicKey } from '@solana/web3.js';
-import { ASSOCIATED_TOKEN_PROGRAM_ID, Token, TOKEN_PROGRAM_ID, u64 } from '@solana/spl-token';
+import { PublicKey } from '@trezoa/web3.js';
+import { ASSOCIATED_TOKEN_PROGRAM_ID, Token, TOKEN_PROGRAM_ID, u64 } from '@trezoa/tpl-token';
 import { Wallet } from '../wallet';
 import { Connection } from '../Connection';
 import { sendTransaction } from './transactions';
-import { Account, Transaction } from '@metaplex-foundation/mpl-core';
+import { Account, Transaction } from '@trezoaplex-foundation/tpl-core';
 import { CreateAssociatedTokenAccount } from '../transactions/CreateAssociatedTokenAccount';
 
 /** Parameters for {@link sendToken} **/
@@ -29,11 +29,11 @@ export interface SendTokenResponse {
  * Send a token to another account.
  *
  * This action will do the following:
- * 1. Check if the destination account has an associated token account for the SPL token at hand
+ * 1. Check if the destination account has an associated token account for the TPL token at hand
  * 2. If the associated token account doesn't exist, it will be created
  * 3. The token will be transferred to the associated token account
  *
- * Please take into account that creating an account will [automatically allocate lamports for rent exemption](https://docs.solana.com/implemented-proposals/rent) which will make it a very expensive instruction to run in bulk
+ * Please take into account that creating an account will [automatically allocate lamports for rent exemption](https://docs.trezoa.com/itplemented-proposals/rent) which will make it a very expensive instruction to run in bulk
  */
 export const sendToken = async ({
   connection,

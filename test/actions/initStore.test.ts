@@ -1,8 +1,8 @@
-import { Keypair } from '@solana/web3.js';
+import { Keypair } from '@trezoa/web3.js';
 import { Connection, NodeWallet } from '../../src';
 import { initStore, initStoreV2 } from '../../src/actions';
 import { FEE_PAYER, NETWORK } from '../utils';
-import { Store } from '@metaplex-foundation/mpl-metaplex';
+import { Store } from '@trezoaplex-foundation/tpl-metaplex';
 import { uri } from './shared';
 
 describe('init Store', () => {

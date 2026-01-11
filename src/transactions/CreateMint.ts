@@ -1,6 +1,6 @@
-import { Transaction } from '@metaplex-foundation/mpl-core';
-import { MintLayout, Token, TOKEN_PROGRAM_ID } from '@solana/spl-token';
-import { PublicKey, SystemProgram, TransactionCtorFields } from '@solana/web3.js';
+import { Transaction } from '@trezoaplex-foundation/tpl-core';
+import { MintLayout, Token, TOKEN_PROGRAM_ID } from '@trezoa/tpl-token';
+import { PublicKey, SystemProgram, TransactionCtorFields } from '@trezoa/web3.js';
 
 type CreateMintParams = {
   newAccountPubkey: PublicKey;

@@ -1,8 +1,8 @@
 /** @internal */
 export * as transactions from '../transactions';
 
-export * as auction from '@metaplex-foundation/mpl-auction';
-export * as core from '@metaplex-foundation/mpl-core';
-export * as metaplex from '@metaplex-foundation/mpl-metaplex';
-export * as metadata from '@metaplex-foundation/mpl-token-metadata';
-export * as vault from '@metaplex-foundation/mpl-token-vault';
+export * as auction from '@trezoaplex-foundation/tpl-auction';
+export * as core from '@trezoaplex-foundation/tpl-core';
+export * as metaplex from '@trezoaplex-foundation/tpl-metaplex';
+export * as metadata from '@trezoaplex-foundation/tpl-token-metadata';
+export * as vault from '@trezoaplex-foundation/tpl-token-vault';

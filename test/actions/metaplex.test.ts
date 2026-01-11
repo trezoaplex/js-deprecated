@@ -1,7 +1,7 @@
 import { jest } from '@jest/globals';
-import { TupleNumericType, Transaction } from '@metaplex-foundation/mpl-core';
-import { AccountLayout, NATIVE_MINT } from '@solana/spl-token';
-import { Keypair, sendAndConfirmTransaction } from '@solana/web3.js';
+import { TupleNumericType, Transaction } from '@trezoaplex-foundation/tpl-core';
+import { AccountLayout, NATIVE_MINT } from '@trezoa/tpl-token';
+import { Keypair, sendAndConfirmTransaction } from '@trezoa/web3.js';
 import BN from 'bn.js';
 import { Connection } from '../../src';
 import {
@@ -13,12 +13,12 @@ import {
   AuctionWinnerTokenTypeTracker,
   InitAuctionManagerV2,
   StartAuction,
-} from '@metaplex-foundation/mpl-metaplex';
-import { Auction } from '@metaplex-foundation/mpl-auction';
+} from '@trezoaplex-foundation/tpl-metaplex';
+import { Auction } from '@trezoaplex-foundation/tpl-auction';
 import { CreateTokenAccount } from '../../src/transactions';
 import { FEE_PAYER, NETWORK, VAULT_PUBKEY } from '../utils';
 
-describe.skip('Metaplex transactions', () => {
+describe.skip('Trezoaplex transactions', () => {
   let connection: Connection;
   let owner: Keypair;
 

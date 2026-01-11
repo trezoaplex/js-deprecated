@@ -11,7 +11,7 @@ const rustGithubRepository = 'metaplex-program-library';
 const repositoryDir = `${rustGithubRepository}-master`;
 const rustProgramsRepository = `https://github.com/metaplex-foundation/${rustGithubRepository}/archive/refs/heads/master.zip`;
 
-const isLocal = process.env.LOCAL_MPL === '1';
+const isLocal = process.env.LOCAL_TPL === '1';
 
 function outputAndExitError(error: Error): void {
   console.error(`${error.name}: ${error.message}`);

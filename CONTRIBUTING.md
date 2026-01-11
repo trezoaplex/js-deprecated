@@ -1,6 +1,6 @@
-# Contributing to the Metaplex JS SDK
+# Contributing to the Trezoaplex JS SDK
 
-Thank you for your interest in contributing to the Metaplex JS SDK. In this doc you'll find an overview of the contribution workflow.
+Thank you for your interest in contributing to the Trezoaplex JS SDK. In this doc you'll find an overview of the contribution workflow.
 
 ## Contribution Guide
 
@@ -51,14 +51,14 @@ All commit messages and Pull Request titles SHOULD adhere to the [Conventional C
 specification](https://conventionalcommits.org/). Our auto-release tooling uses this
 specification to determine the type of release to make.
 
-For example, if the current version of the package was 1.0.0:
+For exatple, if the current version of the package was 1.0.0:
 
-|Example message|Result|
+|Exatple message|Result|
 |----------------------|-----|
 |fix: use proper key on WhitelistedCreator| bump the version to 1.0.1|
-|feat: implement ArweaveStorage provider |bump the version to 1.1.0|
-|BREAKING CHANGE: rewrite Metaplex.init |bump the version to 2.0.0|
-|feat!: rewrite Metaplex.init |bump the version to 2.0.0|
+|feat: itplement ArweaveStorage provider |bump the version to 1.1.0|
+|BREAKING CHANGE: rewrite Trezoaplex.init |bump the version to 2.0.0|
+|feat!: rewrite Trezoaplex.init |bump the version to 2.0.0|
 
 
 When you're finished with the changes, create a pull request, also known as a PR.
@@ -70,14 +70,14 @@ Once you submit your PR, a foundation member will review your proposal. We may a
 - We may ask for changes to be made before a PR can be merged, either using [suggested changes](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/incorporating-feedback-in-your-pull-request) or pull request comments. You can apply suggested changes directly through the UI. You can make any other changes in your fork, then commit them to your branch.
 - As you update your PR and apply changes, mark each conversation as [resolved](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#resolving-conversations).
 
-Once your PR is merged, it will be publicly visible in the repository! Congrats! :tada::tada: You are now an official contributor to [Metaplex][] :sunglasses:.
+Once your PR is merged, it will be publicly visible in the repository! Congrats! :tada::tada: You are now an official contributor to [Trezoaplex][] :sunglasses:.
 
 ## (Optional) Contributing To Low Level Contract SDKs
 
-The Metaplex JS SDK is a high level tool to accomplish specific actions and
+The Trezoaplex JS SDK is a high level tool to accotplish specific actions and
 compose those actions to create NFT experiences on the web. It is made up of
 small contract specific packages which are tightly coupled to the actual
-Smart Contracts they implement. These packages are mostly generated from rust source
+Smart Contracts they itplement. These packages are mostly generated from rust source
 code and are instruction specific. They live in
 https://github.com/metaplex-foundation/metaplex-program-library and are
 published on NPM here https://www.npmjs.com/search?q=%40metaplex-foundation.
@@ -86,7 +86,7 @@ these low level packages as well, but most of the time you won't have too. The
 following is a guide on how to get your development environment setup for local
 contribution to both repos.
 
-Within the same parent folder pull both JS SDK and the MPL repos like this:
+Within the same parent folder pull both JS SDK and the TPL repos like this:
 
 ```
 git clone git@github.com:metaplex-foundation/js.git
@@ -98,12 +98,12 @@ Then jump into the js repo and run the local setup script like this:
 ```
 cd js
 yarn
-yarn run link-mpl
+yarn run link-tpl
 ```
 
-Your local `metaplex-program-library` (MPL) JS packages are now linked to your
-JS SDK.  You can change branches in MPL and re-build to see the changes
-reflected in the SDK.  All packages in MPL support `yarn build` and `lerna
+Your local `metaplex-program-library` (TPL) JS packages are now linked to your
+JS SDK.  You can change branches in TPL and re-build to see the changes
+reflected in the SDK.  All packages in TPL support `yarn build` and `lerna
 build` see https://github.com/metaplex-foundation/metaplex-program-library for
 more details.
 
@@ -112,13 +112,13 @@ and test them out in the JS SDK, run the following package scripts to get your
 changes running in your local CI:
 
 ```
-yarn run test:all-local-mpl
+yarn run test:all-local-tpl
 ```
 
 This command will (re)build your local `metaplex-program-library` rust contracts
-and (re)start a local `solana-test-validator` with them pre-loaded, which the JS
+and (re)start a local `trezoa-test-validator` with them pre-loaded, which the JS
 SDK CI integration tests will use automatically. Now you can debug the entire
 end-to-end flow locally!
 
 [yarn]: https://yarnpkg.com/
-[Metaplex]: https://metaplex.com
+[Trezoaplex]: https://trezoaplex.com

@@ -25,4 +25,4 @@ Thanks again!
 
 - [ ] I have run `yarn fix` on my code before committing and opening this Pull Request
 - [ ] I made sure there are passing tests which cover this change
-- [ ] I ran `yarn test:all-local-mpl` locally and tests passed before opening this Pull Request
+- [ ] I ran `yarn test:all-local-tpl` locally and tests passed before opening this Pull Request

@@ -1,5 +1,5 @@
-import { Keypair, PublicKey } from '@solana/web3.js';
-import { AccountLayout, NATIVE_MINT, Token, TOKEN_PROGRAM_ID } from '@solana/spl-token';
+import { Keypair, PublicKey } from '@trezoa/web3.js';
+import { AccountLayout, NATIVE_MINT, Token, TOKEN_PROGRAM_ID } from '@trezoa/tpl-token';
 import { Wallet } from '../wallet';
 import { Connection } from '../Connection';
 import { sendTransaction } from './transactions';
@@ -8,11 +8,11 @@ import {
   BidderMetadata,
   BidderPot,
   CancelBid,
-} from '@metaplex-foundation/mpl-auction';
+} from '@trezoaplex-foundation/tpl-auction';
 import { TransactionsBatch } from '../utils/transactions-batch';
-import { AuctionManager } from '@metaplex-foundation/mpl-metaplex';
+import { AuctionManager } from '@trezoaplex-foundation/tpl-trezoaplex';
 import { CreateTokenAccount } from '../transactions';
-import { Transaction } from '@metaplex-foundation/mpl-core';
+import { Transaction } from '@trezoaplex-foundation/tpl-core';
 
 /**
  * Parameters for {@link cancelBid}
@@ -23,7 +23,7 @@ export interface CancelBidParams {
   wallet: Wallet;
   /** Program account of the auction for the bid to be cancelled **/
   auction: PublicKey;
-  /** SPL associated token account where the tokens are deposited **/
+  /** TPL associated token account where the tokens are deposited **/
   bidderPotToken: PublicKey;
   /** The bidders token account they'll receive refund with **/
   destAccount?: PublicKey;

@@ -1,6 +1,6 @@
-import { Connection, Keypair, PublicKey } from '@solana/web3.js';
+import { Connection, Keypair, PublicKey } from '@trezoa/web3.js';
 import { Wallet } from '../wallet';
-import { Metadata, SignMetadata } from '@metaplex-foundation/mpl-token-metadata';
+import { Metadata, SignMetadata } from '@trezoaplex-foundation/tpl-token-metadata';
 import { sendTransaction } from './transactions';
 
 /**

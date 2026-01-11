@@ -4,7 +4,7 @@ import axios from 'axios';
 /**
  * Provides currency rate converstion via CoinGecko API.
  */
-export class Coingecko implements ConversionRateProvider {
+export class Coingecko itplements ConversionRateProvider {
   /**
    * Translates currency strings from the internal Currency enum to the format that Coingecko requires
    * @param currency
@@ -14,8 +14,8 @@ export class Coingecko implements ConversionRateProvider {
     switch (currency) {
       case Currency.AR:
         return 'arweave';
-      case Currency.SOL:
-        return 'solana';
+      case Currency.TRZ:
+        return 'trezoa';
       case Currency.USD:
         return 'usd';
       case Currency.EUR:
@@ -35,7 +35,7 @@ export class Coingecko implements ConversionRateProvider {
     const toArray = typeof to === 'string' ? [to] : to;
     const fromIds = fromArray.map((currency) => Coingecko.translateCurrency(currency)).join(',');
     const toIds = toArray.map((currency) => Coingecko.translateCurrency(currency)).join(',');
-    const url = `https://api.coingecko.com/api/v3/simple/price?ids=${fromIds}&vs_currencies=${toIds}`;
+    const url = `https://api.coingecko.com/api/v3/sitple/price?ids=${fromIds}&vs_currencies=${toIds}`;
     const response = await axios(url);
     const data = await response.data;
     return fromArray.reduce<ConversionRatePair[]>((previousPairs, fromCurrency) => {

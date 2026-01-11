@@ -1,5 +1,5 @@
 import BN from 'bn.js';
-import { PublicKey, TransactionSignature } from '@solana/web3.js';
+import { PublicKey, TransactionSignature } from '@trezoa/web3.js';
 import { Wallet } from '../wallet';
 import { Connection } from '../Connection';
 import { sendTransaction } from './transactions';
@@ -11,9 +11,9 @@ import {
   NATIVE_MINT,
   Token,
   TOKEN_PROGRAM_ID,
-} from '@solana/spl-token';
-import { Auction, AuctionExtended, BidderMetadata } from '@metaplex-foundation/mpl-auction';
-import { Vault } from '@metaplex-foundation/mpl-token-vault';
+} from '@trezoa/tpl-token';
+import { Auction, AuctionExtended, BidderMetadata } from '@trezoaplex-foundation/tpl-auction';
+import { Vault } from '@trezoaplex-foundation/tpl-token-vault';
 import {
   AuctionManager,
   NonWinningConstraint,
@@ -22,14 +22,14 @@ import {
   RedeemParticipationBidV3,
   SafetyDepositConfig,
   WinningConstraint,
-} from '@metaplex-foundation/mpl-metaplex';
+} from '@trezoaplex-foundation/tpl-trezoaplex';
 import {
   Edition,
   EditionMarker,
   MasterEdition,
   Metadata,
   UpdatePrimarySaleHappenedViaToken,
-} from '@metaplex-foundation/mpl-token-metadata';
+} from '@trezoaplex-foundation/tpl-token-metadata';
 
 export interface RedeemParticipationBidV3Params {
   connection: Connection;
@@ -110,7 +110,7 @@ export const redeemParticipationBidV3 = async ({
     txInitBatch.addSigner(account);
     txMainBatch.addAfterTransaction(closeTokenAccountTx);
   } else {
-    // TODO: find out what will happen if currency is not WSOL
+    // TODO: find out what will happen if currency is not WTRZ
     tokenPaymentAccount = await Token.getAssociatedTokenAddress(
       ASSOCIATED_TOKEN_PROGRAM_ID,
       TOKEN_PROGRAM_ID,

@@ -1,5 +1,5 @@
 import path from 'path';
-import { Keypair, PublicKey, TransactionCtorFields } from '@solana/web3.js';
+import { Keypair, PublicKey, TransactionCtorFields } from '@trezoa/web3.js';
 import { tmpdir } from 'os';
 import { readFileSync } from 'fs';
 

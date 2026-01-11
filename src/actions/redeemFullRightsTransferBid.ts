@@ -1,22 +1,22 @@
-import { Keypair, PublicKey } from '@solana/web3.js';
-import { AccountLayout } from '@solana/spl-token';
+import { Keypair, PublicKey } from '@trezoa/web3.js';
+import { AccountLayout } from '@trezoa/tpl-token';
 import { Wallet } from '../wallet';
 import { Connection } from '../Connection';
 import { sendTransaction } from './transactions';
-import { AuctionExtended, BidderMetadata } from '@metaplex-foundation/mpl-auction';
+import { AuctionExtended, BidderMetadata } from '@trezoaplex-foundation/tpl-auction';
 import { TransactionsBatch } from '../utils/transactions-batch';
 import {
   AuctionManager,
-  MetaplexProgram,
+  TrezoaplexProgram,
   RedeemFullRightsTransferBid,
   SafetyDepositConfig,
-} from '@metaplex-foundation/mpl-metaplex';
+} from '@trezoaplex-foundation/tpl-metaplex';
 import { CreateTokenAccount } from '../transactions';
-import { Vault } from '@metaplex-foundation/mpl-token-vault';
+import { Vault } from '@trezoaplex-foundation/tpl-token-vault';
 import {
   Metadata,
   UpdatePrimarySaleHappenedViaToken,
-} from '@metaplex-foundation/mpl-token-metadata';
+} from '@trezoaplex-foundation/tpl-token-metadata';
 
 export interface RedeemFullRightsTransferBidParams {
   connection: Connection;
@@ -183,8 +183,8 @@ export const getRedeemFRTBidTransactions = async ({
 export const getBidRedemptionPDA = async (auction: PublicKey, bidderMeta: PublicKey) => {
   return (
     await PublicKey.findProgramAddress(
-      [Buffer.from(MetaplexProgram.PREFIX), auction.toBuffer(), bidderMeta.toBuffer()],
-      MetaplexProgram.PUBKEY,
+      [Buffer.from(TrezoaplexProgram.PREFIX), auction.toBuffer(), bidderMeta.toBuffer()],
+      TrezoaplexProgram.PUBKEY,
     )
   )[0];
 };

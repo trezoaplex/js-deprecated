@@ -1,6 +1,6 @@
 import BN from 'bn.js';
-import { Commitment, Keypair, PublicKey, TransactionSignature } from '@solana/web3.js';
-import { AccountLayout } from '@solana/spl-token';
+import { Commitment, Keypair, PublicKey, TransactionSignature } from '@trezoa/web3.js';
+import { AccountLayout } from '@trezoa/tpl-token';
 import { Wallet } from '../wallet';
 import { Connection } from '../Connection';
 import { sendTransaction } from './transactions';
@@ -9,8 +9,8 @@ import {
   BidderMetadata,
   BidderPot,
   PlaceBid,
-} from '@metaplex-foundation/mpl-auction';
-import { AuctionManager } from '@metaplex-foundation/mpl-metaplex';
+} from '@trezoaplex-foundation/tpl-auction';
+import { AuctionManager } from '@trezoaplex-foundation/tpl-metaplex';
 import { TransactionsBatch } from '../utils/transactions-batch';
 import { getCancelBidTransactions } from './cancelBid';
 import { CreateTokenAccount } from '../transactions';

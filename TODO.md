@@ -3,7 +3,7 @@
 - [x] Structure
   - [x] Builds and Deployments
   - [x] Connection, Account, Transaction, Errors
-- [x] Programs (serialize/deserialize accounts, rpc transactions, simple actions)
+- [x] Programs (serialize/deserialize accounts, rpc transactions, sitple actions)
   - [ ] Metadata
     - [x] Accounts
       - [x] Metadata
@@ -26,7 +26,7 @@
       - [X] Mint Master Edition
       - [X] Mint Limited Edition from Master
       - [x] Burn
-  - [ ] Metaplex
+  - [ ] Trezoaplex
     - [ ] Accounts
       - [x] Bid Redemption Ticket
       - [x] Auction Manager (V2)

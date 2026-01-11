@@ -1,5 +1,5 @@
-import { NATIVE_MINT } from '@solana/spl-token';
-import { Vault, VaultState } from '@metaplex-foundation/mpl-token-vault';
+import { NATIVE_MINT } from '@trezoa/tpl-token';
+import { Vault, VaultState } from '@trezoaplex-foundation/tpl-token-vault';
 
 import { sleep } from '../../utils';
 import { generateConnectionAndWallet } from '../shared';

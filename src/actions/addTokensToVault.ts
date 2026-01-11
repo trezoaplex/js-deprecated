@@ -1,11 +1,11 @@
 import BN from 'bn.js';
-import { AccountLayout } from '@solana/spl-token';
+import { AccountLayout } from '@trezoa/tpl-token';
 import {
   Vault,
   SafetyDepositBox,
   AddTokenToInactiveVault,
-} from '@metaplex-foundation/mpl-token-vault';
-import { Connection, TransactionSignature, PublicKey, Keypair } from '@solana/web3.js';
+} from '@trezoaplex-foundation/tpl-token-vault';
+import { Connection, TransactionSignature, PublicKey, Keypair } from '@trezoa/web3.js';
 
 import { Wallet } from '../wallet';
 import { createApproveTxs } from './shared';

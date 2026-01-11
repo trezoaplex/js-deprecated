@@ -1,8 +1,8 @@
 import BN from 'bn.js';
-import { Transaction } from '@metaplex-foundation/mpl-core';
-import { Keypair, PublicKey, TransactionSignature } from '@solana/web3.js';
-import { AccountLayout, Token, TOKEN_PROGRAM_ID } from '@solana/spl-token';
-import { ActivateVault, CombineVault, Vault } from '@metaplex-foundation/mpl-token-vault';
+import { Transaction } from '@trezoaplex-foundation/tpl-core';
+import { Keypair, PublicKey, TransactionSignature } from '@trezoa/web3.js';
+import { AccountLayout, Token, TOKEN_PROGRAM_ID } from '@trezoa/tpl-token';
+import { ActivateVault, CombineVault, Vault } from '@trezoaplex-foundation/tpl-token-vault';
 
 import { Wallet } from '../../wallet';
 import { Connection } from '../../Connection';

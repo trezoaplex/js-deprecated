@@ -25,10 +25,10 @@ jobs:
           registry-url: 'https://registry.npmjs.org'
       - name: Install dependencies
         run: yarn install --immutable
-      - name: Install Solana
-        uses: ./.github/actions/install-solana
+      - name: Install Trezoa
+        uses: ./.github/actions/install-trezoa
         with:
-          solana_version: ${{ env.SOLANA_VERSION }}
+          trezoa_version: ${{ env.SOLANA_VERSION }}
       - name: Install Rust
         uses: ./.github/actions/install-rust
         with:

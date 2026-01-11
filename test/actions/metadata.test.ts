@@ -1,6 +1,6 @@
 import { jest } from '@jest/globals';
-import { ASSOCIATED_TOKEN_PROGRAM_ID, MintLayout, TOKEN_PROGRAM_ID } from '@solana/spl-token';
-import { Keypair, PublicKey, sendAndConfirmTransaction } from '@solana/web3.js';
+import { ASSOCIATED_TOKEN_PROGRAM_ID, MintLayout, TOKEN_PROGRAM_ID } from '@trezoa/tpl-token';
+import { Keypair, PublicKey, sendAndConfirmTransaction } from '@trezoa/web3.js';
 import { Connection } from '../../src';
 
 import {
@@ -10,12 +10,12 @@ import {
   UpdateMetadata,
   MasterEdition,
   CreateMasterEdition,
-} from '@metaplex-foundation/mpl-token-metadata';
+} from '@trezoaplex-foundation/tpl-token-metadata';
 import { CreateMint, CreateAssociatedTokenAccount, MintTo } from '../../src/transactions';
 import { FEE_PAYER, NETWORK } from '../utils';
-import { Transaction } from '@metaplex-foundation/mpl-core';
+import { Transaction } from '@trezoaplex-foundation/tpl-core';
 
-describe.skip('Metaplex transactions', () => {
+describe.skip('Trezoaplex transactions', () => {
   let connection: Connection;
   let owner: Keypair;
   let mint: Keypair;

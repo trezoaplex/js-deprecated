@@ -4,16 +4,16 @@ import {
   Vault,
   VaultProgram,
   UpdateExternalPriceAccount,
-} from '@metaplex-foundation/mpl-token-vault';
+} from '@trezoaplex-foundation/tpl-token-vault';
 import {
   Keypair,
   PublicKey,
   SystemProgram,
   TransactionCtorFields,
   TransactionSignature,
-} from '@solana/web3.js';
-import { NATIVE_MINT } from '@solana/spl-token';
-import { Transaction } from '@metaplex-foundation/mpl-core';
+} from '@trezoa/web3.js';
+import { NATIVE_MINT } from '@trezoa/tpl-token';
+import { Transaction } from '@trezoaplex-foundation/tpl-core';
 
 import { Wallet } from '../../wallet';
 import { Connection } from '../../Connection';

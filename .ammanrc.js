@@ -2,9 +2,9 @@
 'use strict';
 const { tmpdir } = require('os');
 const path = require('path');
-const { LOCALHOST, tmpLedgerDir } = require('@metaplex-foundation/amman');
+const { LOCALHOST, tmpLedgerDir } = require('@trezoaplex-foundation/amman');
 
-const isLocal = process.env.LOCAL_MPL === '1';
+const isLocal = process.env.LOCAL_TPL === '1';
 
 const localDeployDir = isLocal ?
   path.resolve(process.cwd(), '../metaplex-program-library', 'target', 'deploy') :
@@ -23,16 +23,16 @@ function localDeployPath(programName) {
 const programs = [
   {
     programId: programIds.metadata,
-    deployPath: localDeployPath('mpl_token_metadata'),
+    deployPath: localDeployPath('tpl_token_metadata'),
   },
   {
     programId: programIds.vault,
-    deployPath: localDeployPath('mpl_token_vault'),
+    deployPath: localDeployPath('tpl_token_vault'),
   },
-  { programId: programIds.auction, deployPath: localDeployPath('mpl_auction') },
+  { programId: programIds.auction, deployPath: localDeployPath('tpl_auction') },
   {
     programId: programIds.metaplex,
-    deployPath: localDeployPath('mpl_metaplex'),
+    deployPath: localDeployPath('tpl_metaplex'),
   },
 ];
 

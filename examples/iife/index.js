@@ -1,7 +1,7 @@
-console.log(solanaWeb3);
+console.log(trezoaWeb3);
 console.log(metaplex);
 
-const { PublicKey } = solanaWeb3;
+const { PublicKey } = trezoaWeb3;
 const { programs, Connection } = metaplex;
 const { Metadata } = programs.metadata;
 

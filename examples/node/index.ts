@@ -1,5 +1,5 @@
 import { Connection, NodeWallet, programs, actions } from '@metaplex/js';
-import { Keypair, PublicKey } from '@solana/web3.js';
+import { Keypair, PublicKey } from '@trezoa/web3.js';
 
 const { Metadata } = programs.metadata;
 const { initStore } = actions;
@@ -44,7 +44,7 @@ const run = async () => {
   // const txId = await connection.sendRawTransaction(signedTx.serialize());
   // console.log(storeId.toString(), txId);
 
-  // Metaplex
+  // Trezoaplex
   const { storeId, txId } = await initStore({ connection, wallet });
   console.log(storeId, txId);
 };

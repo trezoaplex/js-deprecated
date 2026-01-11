@@ -1,12 +1,12 @@
 import { jest } from '@jest/globals';
 import { Connection } from '../src';
-import { Auction } from '@metaplex-foundation/mpl-auction';
+import { Auction } from '@trezoaplex-foundation/tpl-auction';
 import {
   Store,
-  MetaplexKey,
+  TrezoaplexKey,
   AuctionManager,
   PayoutTicket,
-} from '@metaplex-foundation/mpl-metaplex';
+} from '@trezoaplex-foundation/tpl-metaplex';
 import {
   AUCTION_MANAGER_PUBKEY,
   AUCTION_PUBKEY,
@@ -15,7 +15,7 @@ import {
   VAULT_PUBKEY,
 } from './utils';
 
-describe('Metaplex', () => {
+describe('Trezoaplex', () => {
   let connection: Connection;
 
   jest.setTimeout(80000);
@@ -34,7 +34,7 @@ describe('Metaplex', () => {
     test('load', async () => {
       const store = await Store.load(connection, STORE_PUBKEY);
 
-      expect(store.data.key).toEqual(MetaplexKey.StoreV1);
+      expect(store.data.key).toEqual(TrezoaplexKey.StoreV1);
     });
 
     test('getAuctionManagers', async () => {
@@ -57,7 +57,7 @@ describe('Metaplex', () => {
     test('load', async () => {
       const auctionManager = await AuctionManager.load(connection, AUCTION_MANAGER_PUBKEY);
 
-      expect(auctionManager.data.key).toEqual(MetaplexKey.AuctionManagerV2);
+      expect(auctionManager.data.key).toEqual(TrezoaplexKey.AuctionManagerV2);
     });
 
     test('findMany', async () => {

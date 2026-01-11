@@ -22,10 +22,10 @@ import {
   TOKEN_MINT_PUBKEY,
   VAULT_PUBKEY,
 } from '../utils';
-import { EndAuction, RedeemPrintingV2Bid } from '@metaplex-foundation/mpl-metaplex';
+import { EndAuction, RedeemPrintingV2Bid } from '@trezoaplex-foundation/tpl-metaplex';
 import BN from 'bn.js';
 
-describe('Metaplex transactions', () => {
+describe('Trezoaplex transactions', () => {
   test('EndAuction(reveal = null)', async () => {
     const data = new EndAuction(mockTransaction, {
       auctionManager: AUCTION_MANAGER_PUBKEY,

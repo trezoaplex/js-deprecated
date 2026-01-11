@@ -1,4 +1,4 @@
-import { Keypair, PublicKey, Transaction } from '@solana/web3.js';
+import { Keypair, PublicKey, Transaction } from '@trezoa/web3.js';
 
 export interface Wallet {
   publicKey: PublicKey;
@@ -6,7 +6,7 @@ export interface Wallet {
   signAllTransactions(txs: Transaction[]): Promise<Transaction[]>;
 }
 
-export class NodeWallet implements Wallet {
+export class NodeWallet itplements Wallet {
   constructor(readonly payer: Keypair) {}
 
   async signTransaction(tx: Transaction): Promise<Transaction> {

@@ -1,10 +1,10 @@
 // We are keeping an organized enum of all currencies to allow for easier refactoring should
-// we decide to change the way that metaplex names currencies internally
+// we decide to change the way that trezoaplex names currencies internally
 export enum Currency {
   USD = 'usd',
   EUR = 'eur',
   AR = 'ar',
-  SOL = 'sol',
+  TRZ = 'trz',
 }
 
 export type ConversionRatePair = {

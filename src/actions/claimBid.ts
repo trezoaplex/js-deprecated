@@ -1,10 +1,10 @@
-import { PublicKey } from '@solana/web3.js';
+import { PublicKey } from '@trezoa/web3.js';
 import { Wallet } from '../wallet';
 import { Connection } from '../Connection';
 import { sendTransaction } from './transactions';
-import { Auction, AuctionExtended, BidderPot } from '@metaplex-foundation/mpl-auction';
+import { Auction, AuctionExtended, BidderPot } from '@trezoaplex-foundation/tpl-auction';
 import { TransactionsBatch } from '../utils/transactions-batch';
-import { AuctionManager, ClaimBid } from '@metaplex-foundation/mpl-metaplex';
+import { AuctionManager, ClaimBid } from '@trezoaplex-foundation/tpl-trezoaplex';
 
 /**
  * Parameters for {@link claimBid}
@@ -17,7 +17,7 @@ export interface ClaimBidParams {
   auction: PublicKey;
   /** The address of the store the auction manager the bid is being cancelled on belongs to **/
   store: PublicKey;
-  /** Bidder pot SPL associated token account **/
+  /** Bidder pot TPL associated token account **/
   bidderPotToken: PublicKey;
 }
 

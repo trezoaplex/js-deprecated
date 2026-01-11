@@ -1,11 +1,11 @@
-import { Transaction } from '@metaplex-foundation/mpl-core';
+import { Transaction } from '@trezoaplex-foundation/tpl-core';
 import {
   PublicKey,
   SystemProgram,
   TransactionCtorFields,
   TransactionInstruction,
-} from '@solana/web3.js';
-import { config } from '@metaplex-foundation/mpl-core';
+} from '@trezoa/web3.js';
+import { config } from '@trezoaplex-foundation/tpl-core';
 import { Buffer } from 'buffer';
 
 type PayForFilesParams = {

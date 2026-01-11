@@ -1,7 +1,7 @@
-import { Transaction } from '@metaplex-foundation/mpl-core';
-import { AccountLayout, MintLayout, NATIVE_MINT } from '@solana/spl-token';
-import { InitVault, Vault, VaultProgram } from '@metaplex-foundation/mpl-token-vault';
-import { Keypair, PublicKey, SystemProgram, TransactionSignature } from '@solana/web3.js';
+import { Transaction } from '@trezoaplex-foundation/tpl-core';
+import { AccountLayout, MintLayout, NATIVE_MINT } from '@trezoa/tpl-token';
+import { InitVault, Vault, VaultProgram } from '@trezoaplex-foundation/tpl-token-vault';
+import { Keypair, PublicKey, SystemProgram, TransactionSignature } from '@trezoa/web3.js';
 
 import { Wallet } from '../../wallet';
 import { Connection } from '../../Connection';

@@ -1,24 +1,24 @@
 import BN from 'bn.js';
-import { PublicKey } from '@solana/web3.js';
+import { PublicKey } from '@trezoa/web3.js';
 import { Wallet } from '../wallet';
 import { Connection } from '../Connection';
 import { sendTransaction } from './transactions';
-import { Auction, AuctionExtended, BidderMetadata } from '@metaplex-foundation/mpl-auction';
+import { Auction, AuctionExtended, BidderMetadata } from '@trezoaplex-foundation/tpl-auction';
 import { TransactionsBatch } from '../utils/transactions-batch';
 import {
   AuctionManager,
   PrizeTrackingTicket,
   SafetyDepositConfig,
-} from '@metaplex-foundation/mpl-metaplex';
-import { Vault } from '@metaplex-foundation/mpl-token-vault';
+} from '@trezoaplex-foundation/tpl-metaplex';
+import { Vault } from '@trezoaplex-foundation/tpl-token-vault';
 import {
   Edition,
   EditionMarker,
   MasterEdition,
   Metadata,
   UpdatePrimarySaleHappenedViaToken,
-} from '@metaplex-foundation/mpl-token-metadata';
-import { RedeemPrintingV2Bid } from '@metaplex-foundation/mpl-metaplex';
+} from '@trezoaplex-foundation/tpl-token-metadata';
+import { RedeemPrintingV2Bid } from '@trezoaplex-foundation/tpl-metaplex';
 import { prepareTokenAccountAndMintTxs } from './shared';
 import { getBidRedemptionPDA } from './redeemFullRightsTransferBid';
 

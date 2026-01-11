@@ -1,12 +1,12 @@
-import { Connection, Keypair, PublicKey } from '@solana/web3.js';
+import { Connection, Keypair, PublicKey } from '@trezoa/web3.js';
 import {
   ASSOCIATED_TOKEN_PROGRAM_ID,
   MintLayout,
   Token,
   TOKEN_PROGRAM_ID,
-} from '@solana/spl-token';
+} from '@trezoa/tpl-token';
 import { CreateAssociatedTokenAccount, CreateMint, MintTo } from '../../transactions';
-import { Transaction } from '@metaplex-foundation/mpl-core';
+import { Transaction } from '@trezoaplex-foundation/tpl-core';
 
 interface MintTxs {
   mint: Keypair;

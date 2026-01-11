@@ -8,7 +8,7 @@ export abstract class Storage {
   getAssetCostToStore: (
     files: Map<string, Buffer>,
     arweaveRate: number,
-    solanaRate: number,
+    trezoaRate: number,
   ) => Promise<number>;
   upload: (files: Map<string, Buffer>, mintKey: string, txid: string) => Promise<UploadResult>;
 }

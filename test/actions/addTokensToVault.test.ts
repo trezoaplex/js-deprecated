@@ -1,6 +1,6 @@
 import BN from 'bn.js';
-import { Transaction } from '@metaplex-foundation/mpl-core';
-import { sendAndConfirmTransaction } from '@solana/web3.js';
+import { Transaction } from '@trezoaplex-foundation/tpl-core';
+import { sendAndConfirmTransaction } from '@trezoa/web3.js';
 
 import { generateConnectionAndWallet } from './shared';
 import {

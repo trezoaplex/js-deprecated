@@ -1,10 +1,10 @@
-import { Connection, PublicKey } from '@solana/web3.js';
+import { Connection, PublicKey } from '@trezoa/web3.js';
 import { Wallet } from '../wallet';
 import {
   Metadata,
   MetadataDataData,
   UpdateMetadata,
-} from '@metaplex-foundation/mpl-token-metadata';
+} from '@trezoaplex-foundation/tpl-token-metadata';
 import { sendTransaction } from './transactions';
 
 /** Parameters for {@link updateMetadata} **/
@@ -14,7 +14,7 @@ export interface UpdateMetadataParams {
   wallet: Wallet;
   /** Mint address for the NFT token  **/
   editionMint: PublicKey;
-  /** An optional new {@link MetadataDataData} object to replace the current data. This will completely overwrite the data so all fields must be set explicitly. **/
+  /** An optional new {@link MetadataDataData} object to replace the current data. This will cotpletely overwrite the data so all fields must be set explicitly. **/
   newMetadataData?: MetadataDataData;
   newUpdateAuthority?: PublicKey;
   /** This parameter can only be set to true once after which it can't be reverted to false **/

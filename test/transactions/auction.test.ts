@@ -1,5 +1,5 @@
 import BN from 'bn.js';
-import { LAMPORTS_PER_SOL } from '@solana/web3.js';
+import { LAMPORTS_PER_TRZ } from '@trezoa/web3.js';
 import {
   AUCTION_EXTENDED_PUBKEY,
   AUCTION_PUBKEY,
@@ -19,7 +19,7 @@ import {
   PriceFloorType,
   WinnerLimit,
   WinnerLimitType,
-} from '@metaplex-foundation/mpl-auction';
+} from '@trezoaplex-foundation/tpl-auction';
 
 describe('Auction transactions', () => {
   test('CreateAuction', async () => {
@@ -59,7 +59,7 @@ describe('Auction transactions', () => {
         priceFloor: new PriceFloor({ type: PriceFloorType.Minimum }),
         tickSize: new BN(10),
         gapTickSizePercentage: 1,
-        instantSalePrice: new BN(LAMPORTS_PER_SOL),
+        instantSalePrice: new BN(LAMPORTS_PER_TRZ),
         name: null,
       }),
     });

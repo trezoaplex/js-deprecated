@@ -1,5 +1,5 @@
-import { Keypair } from '@solana/web3.js';
-import { Transaction } from '@metaplex-foundation/mpl-core';
+import { Keypair } from '@trezoa/web3.js';
+import { Transaction } from '@trezoaplex-foundation/tpl-core';
 
 interface TransactionsBatchParams {
   beforeTransactions?: Transaction[];

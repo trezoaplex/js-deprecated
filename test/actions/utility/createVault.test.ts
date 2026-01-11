@@ -1,4 +1,4 @@
-import { Vault, VaultState } from '@metaplex-foundation/mpl-token-vault';
+import { Vault, VaultState } from '@trezoaplex-foundation/tpl-token-vault';
 
 import { sleep } from '../../utils';
 import { createVault, createExternalPriceAccount } from '../../../src/actions/utility';

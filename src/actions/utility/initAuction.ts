@@ -1,11 +1,11 @@
-import { Transaction } from '@metaplex-foundation/mpl-core';
+import { Transaction } from '@trezoaplex-foundation/tpl-core';
 import {
   Auction,
   AuctionExtended,
   CreateAuction,
   CreateAuctionArgs,
-} from '@metaplex-foundation/mpl-auction';
-import { PublicKey, TransactionSignature } from '@solana/web3.js';
+} from '@trezoaplex-foundation/tpl-auction';
+import { PublicKey, TransactionSignature } from '@trezoa/web3.js';
 
 import { Wallet } from '../../wallet';
 import { Connection } from '../../Connection';

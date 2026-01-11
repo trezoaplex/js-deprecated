@@ -1,4 +1,4 @@
-import { clusterApiUrl, Commitment, Connection as SolanaConnection } from '@solana/web3.js';
+import { clusterApiUrl, Commitment, Connection as TrezoaConnection } from '@trezoa/web3.js';
 
 export enum ChainId {
   MainnetBeta = 101,
@@ -12,15 +12,15 @@ export const ENV: Record<string, { endpoint: string; ChainId: ChainId }> = {
     ChainId: ChainId.Devnet,
   },
   'mainnet-beta': {
-    endpoint: 'https://api.metaplex.solana.com/',
+    endpoint: 'https://api.metaplex.trezoa.com/',
     ChainId: ChainId.MainnetBeta,
   },
-  'mainnet-beta (Solana)': {
-    endpoint: 'https://api.mainnet-beta.solana.com',
+  'mainnet-beta (Trezoa)': {
+    endpoint: 'https://api.mainnet-beta.trezoa.com',
     ChainId: ChainId.MainnetBeta,
   },
   'mainnet-beta (Serum)': {
-    endpoint: 'https://solana-api.projectserum.com/',
+    endpoint: 'https://trezoa-api.projectserum.com/',
     ChainId: ChainId.MainnetBeta,
   },
   testnet: {
@@ -29,7 +29,7 @@ export const ENV: Record<string, { endpoint: string; ChainId: ChainId }> = {
   },
 };
 
-export class Connection extends SolanaConnection {
+export class Connection extends TrezoaConnection {
   constructor(endpoint: keyof typeof ENV | string = 'mainnet-beta', commitment?: Commitment) {
     if (endpoint in ENV) endpoint = ENV[endpoint].endpoint;
     super(endpoint, commitment);

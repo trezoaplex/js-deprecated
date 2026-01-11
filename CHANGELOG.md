@@ -260,7 +260,7 @@ Co-authored-by: Paul Kurochka <kurochka.p@gmail.com>
 
 ### BREAKING CHANGES
 
-* Don't use Metaplex.init. Provide connection and wallet directly to actions.
+* Don't use Trezoaplex.init. Provide connection and wallet directly to actions.
 
 # 1.0.0 (2021-10-15)
 
@@ -292,7 +292,7 @@ Co-authored-by: Paul Kurochka <kurochka.p@gmail.com>
 * edition marker ([4ed704c](https://github.com/metaplex/js/commit/4ed704c9bb02fb30e49582ffcbfdd663816162f3))
 * find many for auction/manager/metadata ([3900594](https://github.com/metaplex/js/commit/39005940e8af11aca9813cff19c1fb15125fb505))
 * getMetdataByOwnerV2 ([64add73](https://github.com/metaplex/js/commit/64add734ccf1abdc219efebfc178426a4f30d02a))
-* init & actions example ([b661106](https://github.com/metaplex/js/commit/b661106f9b699afa79e210a5db35f964d27faa82))
+* init & actions exatple ([b661106](https://github.com/metaplex/js/commit/b661106f9b699afa79e210a5db35f964d27faa82))
 * metadata findmany creators filter ([cf43617](https://github.com/metaplex/js/commit/cf4361746ca165ec4dca91b3e51383bfffc33c9e))
 * minor fixes ([a750cf3](https://github.com/metaplex/js/commit/a750cf388aec40b4ce394c0c38a217ca9a0b2188))
 * root aliases ([9b7cc08](https://github.com/metaplex/js/commit/9b7cc082b91a4460896efc230231067bd51854db))

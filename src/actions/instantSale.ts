@@ -1,15 +1,15 @@
-import { PublicKey, TransactionSignature } from '@solana/web3.js';
+import { PublicKey, TransactionSignature } from '@trezoa/web3.js';
 import { Wallet } from '../wallet';
 import { Connection } from '../Connection';
-import { Auction, AuctionExtended } from '@metaplex-foundation/mpl-auction';
+import { Auction, AuctionExtended } from '@trezoaplex-foundation/tpl-auction';
 import {
   AuctionManager,
   SafetyDepositConfig,
   WinningConfigType,
-} from '@metaplex-foundation/mpl-metaplex';
+} from '@trezoaplex-foundation/tpl-metaplex';
 import { placeBid } from './placeBid';
 import { claimBid } from './claimBid';
-import { Vault } from '@metaplex-foundation/mpl-token-vault';
+import { Vault } from '@trezoaplex-foundation/tpl-token-vault';
 import { redeemFullRightsTransferBid } from './redeemFullRightsTransferBid';
 import { redeemPrintingV2Bid } from './redeemPrintingV2Bid';
 import {

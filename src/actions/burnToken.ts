@@ -1,14 +1,14 @@
-import { PublicKey } from '@solana/web3.js';
+import { PublicKey } from '@trezoa/web3.js';
 import { Wallet } from '../wallet';
 import { Connection } from '../Connection';
 import { sendTransaction } from './transactions';
-import { Transaction } from '@metaplex-foundation/mpl-core';
-import { Token, TOKEN_PROGRAM_ID, u64 } from '@solana/spl-token';
+import { Transaction } from '@trezoaplex-foundation/tpl-core';
+import { Token, TOKEN_PROGRAM_ID, u64 } from '@trezoa/tpl-token';
 
 /** Parameters for {@link burnToken} **/
 export interface BurnTokenParams {
   connection: Connection;
-  /** Will be used as the fee payer and as the `owner` if none is specified. If ${@link close} is left as its' default `true` value, the `wallet` parameter will also serve as the destination wallet to refund rent exemption SOL lamports to. **/
+  /** Will be used as the fee payer and as the `owner` if none is specified. If ${@link close} is left as its' default `true` value, the `wallet` parameter will also serve as the destination wallet to refund rent exemption TRZ lamports to. **/
   wallet: Wallet;
   /** The associated token account containing the tokens to be burned **/
   account: PublicKey;

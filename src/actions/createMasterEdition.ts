@@ -1,10 +1,10 @@
-import { Connection, PublicKey } from '@solana/web3.js';
+import { Connection, PublicKey } from '@trezoa/web3.js';
 import { Wallet } from '../wallet';
 import {
   CreateMasterEdition,
   MasterEdition,
   Metadata,
-} from '@metaplex-foundation/mpl-token-metadata';
+} from '@trezoaplex-foundation/tpl-token-metadata';
 import { sendTransaction } from './transactions';
 import BN from 'bn.js';
 

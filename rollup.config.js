@@ -65,8 +65,8 @@ const config = ({ browser, format } = { browser: false }) => {
           name: 'metaplex',
           sourcemap: true,
           globals: {
-            '@solana/web3.js': 'solanaWeb3',
-            '@solana/spl-token': 'splToken',
+            '@trezoa/web3.js': 'trezoaWeb3',
+            '@trezoa/tpl-token': 'splToken',
           },
         };
         config.output = [
@@ -81,7 +81,7 @@ const config = ({ browser, format } = { browser: false }) => {
           },
         ];
         config.context = 'window';
-        config.external = ['@solana/web3.js', '@solana/spl-token'];
+        config.external = ['@trezoa/web3.js', '@trezoa/tpl-token'];
         break;
       default:
         throw new Error(`Unknown format: ${format}`);
