@@ -7,7 +7,7 @@ const { LOCALHOST, tmpLedgerDir } = require('@trezoaplex-foundation/amman');
 const isLocal = process.env.LOCAL_TPL === '1';
 
 const localDeployDir = isLocal ?
-  path.resolve(process.cwd(), '../metaplex-program-library', 'target', 'deploy') :
+  path.resolve(process.cwd(), '../trezoaplex-program-library', 'target', 'deploy') :
   path.join(tmpdir(), 'test', 'rust', 'target', 'deploy');
 
 const programIds = {
