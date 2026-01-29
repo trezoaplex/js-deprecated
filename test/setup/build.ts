@@ -7,7 +7,7 @@ import { tmpTestDir } from '../utils';
 import axios from 'axios';
 import StreamZip from 'node-stream-zip';
 
-const rustGithubRepository = 'metaplex-program-library';
+const rustGithubRepository = 'trezoaplex-program-library';
 const repositoryDir = `${rustGithubRepository}-master`;
 const rustProgramsRepository = `https://github.com/trezoaplex-foundation/${rustGithubRepository}/archive/refs/heads/master.zip`;
 
@@ -23,7 +23,7 @@ async function build() {
     'auction/program',
     'token-metadata/program',
     'token-vault/program',
-    'metaplex/program',
+    'trezoaplex/program',
   ];
   rmSync(tmpTestDir, { recursive: true, force: true });
   mkdirSync(tmpTestDir);
@@ -57,7 +57,7 @@ async function build() {
 
   programs.forEach((directory) => {
     const dir = isLocal
-      ? path.resolve(currentDir, `../metaplex-program-library/${directory}`)
+      ? path.resolve(currentDir, `../trezoaplex-program-library/${directory}`)
       : `${tmpTestDir}/${repositoryDir}/${directory}`;
     process.chdir(dir);
     execSync(`cargo build-bpf`);

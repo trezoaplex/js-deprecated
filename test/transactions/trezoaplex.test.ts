@@ -22,7 +22,7 @@ import {
   TOKEN_MINT_PUBKEY,
   VAULT_PUBKEY,
 } from '../utils';
-import { EndAuction, RedeemPrintingV2Bid } from '@trezoaplex-foundation/tpl-metaplex';
+import { EndAuction, RedeemPrintingV2Bid } from '@trezoaplex-foundation/tpl-trezoaplex';
 import BN from 'bn.js';
 
 describe('Trezoaplex transactions', () => {

@@ -13,7 +13,7 @@ import {
   AuctionWinnerTokenTypeTracker,
   InitAuctionManagerV2,
   StartAuction,
-} from '@trezoaplex-foundation/tpl-metaplex';
+} from '@trezoaplex-foundation/tpl-trezoaplex';
 import { Auction } from '@trezoaplex-foundation/tpl-auction';
 import { CreateTokenAccount } from '../../src/transactions';
 import { FEE_PAYER, NETWORK, VAULT_PUBKEY } from '../utils';

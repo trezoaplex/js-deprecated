@@ -6,7 +6,7 @@ import {
   TrezoaplexKey,
   AuctionManager,
   PayoutTicket,
-} from '@trezoaplex-foundation/tpl-metaplex';
+} from '@trezoaplex-foundation/tpl-trezoaplex';
 import {
   AUCTION_MANAGER_PUBKEY,
   AUCTION_PUBKEY,

@@ -1,4 +1,4 @@
-# @trezoaplex/js &middot; [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/metaplex/js/blob/main/LICENSE) [![npm version](https://img.shields.io/npm/v/@trezoaplex/js.svg?style=flat)](https://www.npmjs.com/package/@trezoaplex/js)
+# @trezoaplex/js &middot; [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/trezoaplex/js/blob/main/LICENSE) [![npm version](https://img.shields.io/npm/v/@trezoaplex/js.svg?style=flat)](https://www.npmjs.com/package/@trezoaplex/js)
 
 🚨 **Deprecated library**
 

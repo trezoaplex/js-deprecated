@@ -1,8 +1,8 @@
 console.log(trezoaWeb3);
-console.log(metaplex);
+console.log(trezoaplex);
 
 const { PublicKey } = trezoaWeb3;
-const { programs, Connection } = metaplex;
+const { programs, Connection } = trezoaplex;
 const { Metadata } = programs.metadata;
 
 const metadataPubkey = new PublicKey('CZkFeERacU42qjApPyjamS13fNtz7y1wYLu5jyLpN1WL');

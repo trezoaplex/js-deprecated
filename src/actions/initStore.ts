@@ -2,7 +2,7 @@ import { PublicKey } from '@trezoa/web3.js';
 import { Wallet } from '../wallet';
 import { Connection } from '../Connection';
 import { sendTransaction } from './transactions';
-import { SetStore, Store } from '@trezoaplex-foundation/tpl-metaplex';
+import { SetStore, Store } from '@trezoaplex-foundation/tpl-trezoaplex';
 
 /** Parameters for {@link initStore} **/
 export interface InitStoreParams {
@@ -11,7 +11,7 @@ export interface InitStoreParams {
   wallet: Wallet;
   /**
    * - `true`: anyone can list on the store
-   * - `false`: only [whitelisted creators](https://docs.metaplex.com/architecture/deep_dive/metaplex#whitelistedcreator) can list on the store
+   * - `false`: only [whitelisted creators](https://docs.trezoaplex.com/architecture/deep_dive/trezoaplex#whitelistedcreator) can list on the store
    **/
   isPublic?: boolean;
 }

@@ -24,7 +24,7 @@
   "author": "Trezoaplex Maintainers <contact@trezoaplex.com>",
   "homepage": "https://trezoaplex.com",
   "repository": {
-    "url": "https://github.com/metaplex/js.git"
+    "url": "https://github.com/trezoaplex/js.git"
   },
   "scripts": {
     "doc": "typedoc",
@@ -46,12 +46,12 @@
     "test": "jest --silent false",
     "test:watch": "jest --watch",
     "prepare": "husky install",
-    "link-tpl": "yarn link ../metaplex-program-library --private -r -A"
+    "link-tpl": "yarn link ../trezoaplex-program-library --private -r -A"
   },
   "dependencies": {
     "@trezoaplex-foundation/tpl-auction": "^0.0.2",
     "@trezoaplex-foundation/tpl-core": "^0.0.2",
-    "@trezoaplex-foundation/tpl-metaplex": "^0.0.5",
+    "@trezoaplex-foundation/tpl-trezoaplex": "^0.0.5",
     "@trezoaplex-foundation/tpl-token-metadata": "^1.1.0",
     "@trezoaplex-foundation/tpl-token-vault": "^0.0.2",
     "@trezoa/tpl-token": "^0.1.8",
@@ -68,7 +68,7 @@
   "peerDependencies": {
     "@trezoaplex-foundation/tpl-auction": "^0.0.2",
     "@trezoaplex-foundation/tpl-core": "^0.0.2",
-    "@trezoaplex-foundation/tpl-metaplex": "^0.0.5",
+    "@trezoaplex-foundation/tpl-trezoaplex": "^0.0.5",
     "@trezoaplex-foundation/tpl-token-metadata": "^0.0.2",
     "@trezoaplex-foundation/tpl-token-vault": "^0.0.2",
     "@trezoa/tpl-token": "^0.1.8",

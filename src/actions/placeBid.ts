@@ -10,7 +10,7 @@ import {
   BidderPot,
   PlaceBid,
 } from '@trezoaplex-foundation/tpl-auction';
-import { AuctionManager } from '@trezoaplex-foundation/tpl-metaplex';
+import { AuctionManager } from '@trezoaplex-foundation/tpl-trezoaplex';
 import { TransactionsBatch } from '../utils/transactions-batch';
 import { getCancelBidTransactions } from './cancelBid';
 import { CreateTokenAccount } from '../transactions';

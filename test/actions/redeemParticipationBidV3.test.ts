@@ -2,7 +2,7 @@ import {
   NonWinningConstraint,
   ParticipationConfigV2,
   WinningConstraint,
-} from '@trezoaplex-foundation/tpl-metaplex';
+} from '@trezoaplex-foundation/tpl-trezoaplex';
 import { isEligibleForParticipationPrize } from '../../src/actions';
 
 describe('redeem participation bid v3', () => {

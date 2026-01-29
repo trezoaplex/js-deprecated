@@ -7,14 +7,14 @@ Thank you for your interest in contributing to the Trezoaplex JS SDK. In this do
 ### Reporting new issues
 
 If you find a bug or have an idea for a new feature, [open an Issue
-here](https://github.com/metaplex/js/issues), following the instructions to
+here](https://github.com/trezoaplex/js/issues), following the instructions to
 ensure the issue is triaged properly.
 
 ### Working on existing issues
 
 Search through the [currently open issues](https://github.com/trezoaplex-foundation/js/issues) for something you find interesting.
 If you're new to this project you might also [filter by the "good first issue"
-label](https://github.com/metaplex/js/issues?q=is%3Aopen+is%3Aissue+label%3A"good+first+issue"). Issues that are not yet assigned are free to tackle!
+label](https://github.com/trezoaplex/js/issues?q=is%3Aopen+is%3Aissue+label%3A"good+first+issue"). Issues that are not yet assigned are free to tackle!
 
 ### Contributing code changes
 
@@ -79,7 +79,7 @@ compose those actions to create NFT experiences on the web. It is made up of
 small contract specific packages which are tightly coupled to the actual
 Smart Contracts they itplement. These packages are mostly generated from rust source
 code and are instruction specific. They live in
-https://github.com/trezoaplex-foundation/metaplex-program-library and are
+https://github.com/trezoaplex-foundation/trezoaplex-program-library and are
 published on NPM here https://www.npmjs.com/search?q=%40trezoaplex-foundation.
 When developing features and fixes for the JS SDK you may need to contribute to
 these low level packages as well, but most of the time you won't have too. The
@@ -90,7 +90,7 @@ Within the same parent folder pull both JS SDK and the TPL repos like this:
 
 ```
 git clone git@github.com:trezoaplex-foundation/js.git
-git clone git@github.com:trezoaplex-foundation/metaplex-program-library.git
+git clone git@github.com:trezoaplex-foundation/trezoaplex-program-library.git
 ```
 
 Then jump into the js repo and run the local setup script like this:
@@ -101,13 +101,13 @@ yarn
 yarn run link-tpl
 ```
 
-Your local `metaplex-program-library` (TPL) JS packages are now linked to your
+Your local `trezoaplex-program-library` (TPL) JS packages are now linked to your
 JS SDK.  You can change branches in TPL and re-build to see the changes
 reflected in the SDK.  All packages in TPL support `yarn build` and `lerna
-build` see https://github.com/trezoaplex-foundation/metaplex-program-library for
+build` see https://github.com/trezoaplex-foundation/trezoaplex-program-library for
 more details.
 
-Additionally, if you need to make rust changes to the `metaplex-program-library`
+Additionally, if you need to make rust changes to the `trezoaplex-program-library`
 and test them out in the JS SDK, run the following package scripts to get your
 changes running in your local CI:
 
@@ -115,7 +115,7 @@ changes running in your local CI:
 yarn run test:all-local-tpl
 ```
 
-This command will (re)build your local `metaplex-program-library` rust contracts
+This command will (re)build your local `trezoaplex-program-library` rust contracts
 and (re)start a local `trezoa-test-validator` with them pre-loaded, which the JS
 SDK CI integration tests will use automatically. Now you can debug the entire
 end-to-end flow locally!

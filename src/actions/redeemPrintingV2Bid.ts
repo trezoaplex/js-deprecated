@@ -9,7 +9,7 @@ import {
   AuctionManager,
   PrizeTrackingTicket,
   SafetyDepositConfig,
-} from '@trezoaplex-foundation/tpl-metaplex';
+} from '@trezoaplex-foundation/tpl-trezoaplex';
 import { Vault } from '@trezoaplex-foundation/tpl-token-vault';
 import {
   Edition,
@@ -18,7 +18,7 @@ import {
   Metadata,
   UpdatePrimarySaleHappenedViaToken,
 } from '@trezoaplex-foundation/tpl-token-metadata';
-import { RedeemPrintingV2Bid } from '@trezoaplex-foundation/tpl-metaplex';
+import { RedeemPrintingV2Bid } from '@trezoaplex-foundation/tpl-trezoaplex';
 import { prepareTokenAccountAndMintTxs } from './shared';
 import { getBidRedemptionPDA } from './redeemFullRightsTransferBid';
 

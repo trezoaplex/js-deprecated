@@ -10,7 +10,7 @@ import {
   TrezoaplexProgram,
   RedeemFullRightsTransferBid,
   SafetyDepositConfig,
-} from '@trezoaplex-foundation/tpl-metaplex';
+} from '@trezoaplex-foundation/tpl-trezoaplex';
 import { CreateTokenAccount } from '../transactions';
 import { Vault } from '@trezoaplex-foundation/tpl-token-vault';
 import {

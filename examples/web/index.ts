@@ -1,5 +1,5 @@
 import { PublicKey } from '@trezoa/web3.js';
-import { programs, Connection } from '@metaplex/js';
+import { programs, Connection } from '@trezoaplex/js';
 
 const { Metadata } = programs.metadata;
 

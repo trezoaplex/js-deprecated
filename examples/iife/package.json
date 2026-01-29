@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "license": "MIT",
   "repository": {
-    "url": "https://github.com/metaplex/js.git"
+    "url": "https://github.com/trezoaplex/js.git"
   },
   "private": true,
   "scripts": {

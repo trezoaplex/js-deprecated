@@ -103,9 +103,9 @@
       - [ ] SetVaultAndAuctionAuthorities
       - [ ] UnwindVault
   - [ ] Candy Machine
-    - [ ] [Accounts](https://github.com/trezoaplex-foundation/metaplex-program-library/issues/28)
+    - [ ] [Accounts](https://github.com/trezoaplex-foundation/trezoaplex-program-library/issues/28)
       - [ ] Candy Machine
-    - [ ] [Instructions](https://github.com/trezoaplex-foundation/metaplex-program-library/issues/28)
+    - [ ] [Instructions](https://github.com/trezoaplex-foundation/trezoaplex-program-library/issues/28)
       - [ ] Mint
       - [ ] Update
       - [ ] Initialize

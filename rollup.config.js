@@ -62,7 +62,7 @@ const config = ({ browser, format } = { browser: false }) => {
       case 'iife':
         const base = {
           format: 'iife',
-          name: 'metaplex',
+          name: 'trezoaplex',
           sourcemap: true,
           globals: {
             '@trezoa/web3.js': 'trezoaWeb3',

@@ -12,7 +12,7 @@ export const ENV: Record<string, { endpoint: string; ChainId: ChainId }> = {
     ChainId: ChainId.Devnet,
   },
   'mainnet-beta': {
-    endpoint: 'https://api.metaplex.trezoa.com/',
+    endpoint: 'https://api.trezoaplex.trezoa.com/',
     ChainId: ChainId.MainnetBeta,
   },
   'mainnet-beta (Trezoa)': {

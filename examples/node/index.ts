@@ -1,4 +1,4 @@
-import { Connection, NodeWallet, programs, actions } from '@metaplex/js';
+import { Connection, NodeWallet, programs, actions } from '@trezoaplex/js';
 import { Keypair, PublicKey } from '@trezoa/web3.js';
 
 const { Metadata } = programs.metadata;

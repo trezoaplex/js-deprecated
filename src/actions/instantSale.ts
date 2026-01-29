@@ -6,7 +6,7 @@ import {
   AuctionManager,
   SafetyDepositConfig,
   WinningConfigType,
-} from '@trezoaplex-foundation/tpl-metaplex';
+} from '@trezoaplex-foundation/tpl-trezoaplex';
 import { placeBid } from './placeBid';
 import { claimBid } from './claimBid';
 import { Vault } from '@trezoaplex-foundation/tpl-token-vault';
