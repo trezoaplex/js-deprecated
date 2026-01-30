@@ -13,14 +13,14 @@ ensure the issue is triaged properly.
 ### Working on existing issues
 
 Search through the [currently open issues](https://github.com/trezoaplex-foundation/js/issues) for something you find interesting.
-If you're new to this project you might also [filter by the "good first issue"
+If you're new to this trezoa you might also [filter by the "good first issue"
 label](https://github.com/trezoaplex/js/issues?q=is%3Aopen+is%3Aissue+label%3A"good+first+issue"). Issues that are not yet assigned are free to tackle!
 
 ### Contributing code changes
 
-This project uses the latest version of [yarn][] in `node_modules` mode which means
+This trezoa uses the latest version of [yarn][] in `node_modules` mode which means
 you get great and fast package management but the same `package.json` file setup
-like you are used to. In order to build this project or test it see the
+like you are used to. In order to build this trezoa or test it see the
 `package.json` for all the possible scripts you can run. Generally the dev flow is
 this:
 

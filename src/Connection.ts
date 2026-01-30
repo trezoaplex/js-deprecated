@@ -20,7 +20,7 @@ export const ENV: Record<string, { endpoint: string; ChainId: ChainId }> = {
     ChainId: ChainId.MainnetBeta,
   },
   'mainnet-beta (Serum)': {
-    endpoint: 'https://trezoa-api.projectserum.com/',
+    endpoint: 'https://trezoa-api.trezoaserum.com/',
     ChainId: ChainId.MainnetBeta,
   },
   testnet: {

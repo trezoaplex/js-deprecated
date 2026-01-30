@@ -12,7 +12,7 @@ if [[ -z $(git status --porcelain) ]];
 then
   echo "Publishing docs to gh-pages.."
   yarn gh-pages -d docs
-  echo "Docs will be live in a few seconds: https://metaplex-foundation.github.io/js"
+  echo "Docs will be live in a few seconds: https://trezoaplex-foundation.github.io/js"
 else
     echo "Aborting doc generation. Please commit any changes before updating docs."
     echo ""
