@@ -962,9 +962,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@trezoaplex-foundation/tpl-metaplex@npm:^0.0.5":
+"@trezoaplex-foundation/tpl-trezoaplex@npm:^0.0.5":
   version: 0.0.5
-  resolution: "@trezoaplex-foundation/tpl-metaplex@npm:0.0.5"
+  resolution: "@trezoaplex-foundation/tpl-trezoaplex@npm:0.0.5"
   dependencies:
     "@trezoaplex-foundation/tpl-auction": ^0.0.2
     "@trezoaplex-foundation/tpl-core": ^0.0.2
@@ -1018,7 +1018,7 @@ __metadata:
     "@trezoaplex-foundation/amman": ^0.0.8
     "@trezoaplex-foundation/tpl-auction": ^0.0.2
     "@trezoaplex-foundation/tpl-core": ^0.0.2
-    "@trezoaplex-foundation/tpl-metaplex": ^0.0.5
+    "@trezoaplex-foundation/tpl-trezoaplex": ^0.0.5
     "@trezoaplex-foundation/tpl-token-metadata": ^1.1.0
     "@trezoaplex-foundation/tpl-token-vault": ^0.0.2
     "@rollup/plugin-commonjs": ^20.0.0
@@ -1067,7 +1067,7 @@ __metadata:
   peerDependencies:
     "@trezoaplex-foundation/tpl-auction": ^0.0.2
     "@trezoaplex-foundation/tpl-core": ^0.0.2
-    "@trezoaplex-foundation/tpl-metaplex": ^0.0.5
+    "@trezoaplex-foundation/tpl-trezoaplex": ^0.0.5
     "@trezoaplex-foundation/tpl-token-metadata": ^0.0.2
     "@trezoaplex-foundation/tpl-token-vault": ^0.0.2
     "@trezoa/tpl-token": ^0.1.8
